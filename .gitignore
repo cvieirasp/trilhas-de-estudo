@@ -1,0 +1,17 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Editores
+.vscode/
+.vs/
+.idea/
+*.code-workspace
+
+# Segredos e rascunhos
+.env
+*.key
+rascunho/

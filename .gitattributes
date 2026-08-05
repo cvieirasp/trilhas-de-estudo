@@ -1,0 +1,15 @@
+# Normaliza o fim de linha: LF no historico, CRLF no disco do Windows.
+# Isso evita que um arquivo apareca inteiro como alterado ao trocar de maquina.
+* text=auto
+
+# Arquivos que precisam de um fim de linha especifico
+*.md   text eol=lf
+*.sh   text eol=lf
+*.bat  text eol=crlf
+*.ps1  text eol=crlf
+
+# Binarios: nunca converter
+*.png  binary
+*.jpg  binary
+*.pdf  binary
+*.zip  binary
